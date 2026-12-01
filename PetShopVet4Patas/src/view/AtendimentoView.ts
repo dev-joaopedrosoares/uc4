@@ -1,8 +1,8 @@
-import { Animal } from "../model/animal";
-import { Atendimento } from "../model/atendimento";
-import { Cliente } from "../model/cliente";
-import { Servico } from "../model/servico";
-import { Veterinario } from "../model/veterinario";
+import { Animal } from "../model/Animal";
+import { Atendimento } from "../model/Atendimento";
+import { Cliente } from "../model/Cliente";
+import { Servico } from "../model/Servico";
+import { Veterinario } from "../model/Veterinario";
 
 export class AtendimentoView {
     private moeda(valor: number): string {

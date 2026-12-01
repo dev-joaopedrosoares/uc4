@@ -1,9 +1,10 @@
 {"name":"petshopvet4patas",
 "version":"1.0.0",
 "private":true,
-"scripts":{
-"build":"tsc",
+"scripts":{"build":"tsc",
 "start":"node dist/main.js",
 "dev":"npm run build && npm start",
 "test":"npm run build && node dist/testes.js"},
-"devDependencies":{"typescript":"5.8.3"}}
+"devDependencies":{"@types/node":"^22.12.0",
+"tsx":"^4.23.15",
+"typescript":"^5.8.3"}}
